@@ -1,0 +1,197 @@
+{
+  "status": "CLOSED_FORM_INTERVALS_AND_FINANCIAL_SHARE_FRONTIERS",
+  "evidence_type": "constructed_fixed_dispatch",
+  "formula": "G_min(alpha)=max(0,-a-b,max(0,-b)/(1-alpha),max(0,-a-U)/alpha), with endpoint feasibility rules",
+  "bounds_are_inclusive": true,
+  "unknown_or_infinite_csv_values_are_not_zero": true,
+  "financial_share_display_step": 0.01,
+  "new_physical_candidate_grid_added": false,
+  "maximum_three_inequality_oracle_error_cny": 0.0,
+  "anchors": [
+    {
+      "anchor_id": "restricted_B",
+      "case_id": "restricted_contract",
+      "fixed_dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_id": "B",
+      "fixed_delivered_heat_mwh": 2100.0,
+      "a_source_pretransfer_npv_cny": -509369.57493094343,
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "payment_upper_pv_cny": 217972.81880179243,
+      "budget_cny": 300000,
+      "feasible_source_support_share_interval": [
+        0.9713225204305033,
+        1.0
+      ],
+      "payment_intervals_by_source_share": {
+        "0.0": null,
+        "0.5": null,
+        "1.0": [
+          209369.57493094343,
+          217972.81880179243
+        ]
+      },
+      "minimum_grant_with_free_allocation_cny": 291396.756129151,
+      "analytic_threshold_numerators_cny": {
+        "total": 0.0,
+        "operator": 0.0,
+        "source_cap": 291396.756129151
+      },
+      "alpha_coordinates_include_analytic_crossings": true,
+      "source_dispatch_varied": false
+    },
+    {
+      "anchor_id": "restricted_A",
+      "case_id": "restricted_contract",
+      "fixed_dispatch_kw": [
+        [
+          810.0,
+          0.0
+        ],
+        [
+          500,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_id": "A",
+      "fixed_delivered_heat_mwh": 2370.0,
+      "a_source_pretransfer_npv_cny": 101328.18901192897,
+      "b_operator_pretransfer_npv_cny": -36469.77664278797,
+      "payment_upper_pv_cny": 245997.89550488003,
+      "budget_cny": 300000,
+      "feasible_source_support_share_interval": [
+        0.0,
+        0.8784340778573735
+      ],
+      "payment_intervals_by_source_share": {
+        "0.0": [
+          0.0,
+          245997.89550488003
+        ],
+        "0.5": [
+          0.0,
+          113530.22335721203
+        ],
+        "1.0": null
+      },
+      "minimum_grant_with_free_allocation_cny": 36469.77664278797,
+      "analytic_threshold_numerators_cny": {
+        "total": 0.0,
+        "operator": 36469.77664278797,
+        "source_cap": 0.0
+      },
+      "alpha_coordinates_include_analytic_crossings": true,
+      "source_dispatch_varied": false
+    },
+    {
+      "anchor_id": "flexible_B",
+      "case_id": "flexible_contract",
+      "fixed_dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_id": "B",
+      "fixed_delivered_heat_mwh": 2100.0,
+      "a_source_pretransfer_npv_cny": -509369.57493094343,
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "payment_upper_pv_cny": 1307836.9128107545,
+      "budget_cny": 300000,
+      "feasible_source_support_share_interval": [
+        0.0,
+        1.0
+      ],
+      "payment_intervals_by_source_share": {
+        "0.0": [
+          509369.57493094343,
+          1307836.9128107545
+        ],
+        "0.5": [
+          359369.57493094343,
+          1307836.9128107545
+        ],
+        "1.0": [
+          209369.57493094343,
+          1307836.9128107545
+        ]
+      },
+      "minimum_grant_with_free_allocation_cny": 0.0,
+      "analytic_threshold_numerators_cny": {
+        "total": 0.0,
+        "operator": 0.0,
+        "source_cap": 0.0
+      },
+      "alpha_coordinates_include_analytic_crossings": true,
+      "source_dispatch_varied": false
+    },
+    {
+      "anchor_id": "stress_B",
+      "case_id": "operator_cost_stress",
+      "fixed_dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "source_id": "B",
+      "fixed_delivered_heat_mwh": 2100.0,
+      "a_source_pretransfer_npv_cny": -509369.57493094343,
+      "b_operator_pretransfer_npv_cny": -940348.4450880853,
+      "payment_upper_pv_cny": 1307836.9128107545,
+      "budget_cny": 1500000,
+      "feasible_source_support_share_interval": [
+        0.0,
+        0.37310103660794314
+      ],
+      "payment_intervals_by_source_share": {
+        "0.0": [
+          509369.57493094343,
+          559651.5549119147
+        ],
+        "0.5": null,
+        "1.0": null
+      },
+      "minimum_grant_with_free_allocation_cny": 1449718.0200190288,
+      "analytic_threshold_numerators_cny": {
+        "total": 1449718.0200190288,
+        "operator": 940348.4450880853,
+        "source_cap": 0.0
+      },
+      "alpha_coordinates_include_analytic_crossings": true,
+      "source_dispatch_varied": false
+    }
+  ]
+}

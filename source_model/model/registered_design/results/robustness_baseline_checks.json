@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rows": 24,
+  "selected_scalar_fields_compared": 456,
+  "all_24_candidate_ids_equal": true,
+  "all_48_feasible_and_raw_optimal_set_hashes_equal": true,
+  "maximum_numeric_difference": 0.0,
+  "absolute_tolerance_cny_or_energy": 1e-06
+}

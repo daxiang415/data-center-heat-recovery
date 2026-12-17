@@ -1,0 +1,145 @@
+{
+  "status": "SAME_CANDIDATE_MINIMUM_GRANT_DECOMPOSITION",
+  "anchors": [
+    {
+      "anchor_id": "restricted_B",
+      "case_id": "restricted_contract",
+      "candidate_id": 1000,
+      "resource_npv_cny": 1350281.9799809712,
+      "annual_delivered_mwh": 2100.0,
+      "source_origin_delivered_mwh": 1680.0,
+      "electric_origin_delivered_mwh": 420.0,
+      "hp_electricity_mwh": 466.6666666666667,
+      "active_source_count": 1,
+      "B_bilateral": 0.0,
+      "B_directed_uncapped": 0.0,
+      "B_directed_capped": 291396.756129151,
+      "direction_premium": 0.0,
+      "cap_premium": 291396.756129151,
+      "resource_npv": 1350281.9799809712,
+      "source_deficit_total": 509369.57493094343,
+      "capped_transferable_deficit": 217972.81880179243,
+      "a_sources_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_cny": 1859651.5549119147,
+      "payment_caps_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "original_budget_cny": 300000,
+      "fixed_route_minimum_source_cny": 291396.756129151,
+      "fixed_route_source_status": "FINITE",
+      "fixed_route_minimum_operator_cny": null,
+      "fixed_route_operator_status": "STRUCTURALLY_INFEASIBLE",
+      "fixed_route_minimum_split_cny": 582793.512258302,
+      "fixed_route_split_status": "FINITE"
+    },
+    {
+      "anchor_id": "restricted_A",
+      "case_id": "restricted_contract",
+      "candidate_id": 15443,
+      "resource_npv_cny": 64858.412369141006,
+      "annual_delivered_mwh": 2370.0,
+      "source_origin_delivered_mwh": 1580.0,
+      "electric_origin_delivered_mwh": 790.0,
+      "hp_electricity_mwh": 877.7777777777777,
+      "active_source_count": 1,
+      "B_bilateral": 0.0,
+      "B_directed_uncapped": 36469.77664278797,
+      "B_directed_capped": 36469.77664278797,
+      "direction_premium": 36469.77664278797,
+      "cap_premium": 0.0,
+      "resource_npv": 64858.412369141006,
+      "source_deficit_total": 0.0,
+      "capped_transferable_deficit": 0.0,
+      "a_sources_cny": [
+        101328.18901192897,
+        0.0
+      ],
+      "b_operator_cny": -36469.77664278797,
+      "payment_caps_cny": [
+        245997.89550488003,
+        0.0
+      ],
+      "original_budget_cny": 300000,
+      "fixed_route_minimum_source_cny": null,
+      "fixed_route_source_status": "STRUCTURALLY_INFEASIBLE",
+      "fixed_route_minimum_operator_cny": 36469.77664278797,
+      "fixed_route_operator_status": "FINITE",
+      "fixed_route_minimum_split_cny": 72939.55328557594,
+      "fixed_route_split_status": "FINITE"
+    },
+    {
+      "anchor_id": "flexible_B",
+      "case_id": "flexible_contract",
+      "candidate_id": 1000,
+      "resource_npv_cny": 1350281.9799809712,
+      "annual_delivered_mwh": 2100.0,
+      "source_origin_delivered_mwh": 1680.0,
+      "electric_origin_delivered_mwh": 420.0,
+      "hp_electricity_mwh": 466.6666666666667,
+      "active_source_count": 1,
+      "B_bilateral": 0.0,
+      "B_directed_uncapped": 0.0,
+      "B_directed_capped": 0.0,
+      "direction_premium": 0.0,
+      "cap_premium": 0.0,
+      "resource_npv": 1350281.9799809712,
+      "source_deficit_total": 509369.57493094343,
+      "capped_transferable_deficit": 509369.57493094343,
+      "a_sources_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_cny": 1859651.5549119147,
+      "payment_caps_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "original_budget_cny": 300000,
+      "fixed_route_minimum_source_cny": 0.0,
+      "fixed_route_source_status": "FINITE",
+      "fixed_route_minimum_operator_cny": 0.0,
+      "fixed_route_operator_status": "FINITE",
+      "fixed_route_minimum_split_cny": 0.0,
+      "fixed_route_split_status": "FINITE"
+    },
+    {
+      "anchor_id": "stress_B",
+      "case_id": "operator_cost_stress",
+      "candidate_id": 1000,
+      "resource_npv_cny": -1449718.0200190288,
+      "annual_delivered_mwh": 2100.0,
+      "source_origin_delivered_mwh": 1680.0,
+      "electric_origin_delivered_mwh": 420.0,
+      "hp_electricity_mwh": 466.6666666666667,
+      "active_source_count": 1,
+      "B_bilateral": 1449718.0200190288,
+      "B_directed_uncapped": 1449718.0200190288,
+      "B_directed_capped": 1449718.0200190288,
+      "direction_premium": 0.0,
+      "cap_premium": 0.0,
+      "resource_npv": -1449718.0200190288,
+      "source_deficit_total": 509369.57493094343,
+      "capped_transferable_deficit": 509369.57493094343,
+      "a_sources_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_cny": -940348.4450880853,
+      "payment_caps_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "original_budget_cny": 1500000,
+      "fixed_route_minimum_source_cny": null,
+      "fixed_route_source_status": "STRUCTURALLY_INFEASIBLE",
+      "fixed_route_minimum_operator_cny": 1449718.0200190288,
+      "fixed_route_operator_status": "FINITE",
+      "fixed_route_minimum_split_cny": 1880696.8901761705,
+      "fixed_route_split_status": "FINITE"
+    }
+  ]
+}

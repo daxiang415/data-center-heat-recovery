@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "evidence_type": "scenario",
+  "currency": "CNY",
+  "price_year": null,
+  "time_basis": "synthetic 8760-hour year represented by three constant blocks",
+  "annual_discount_rate": 0.05,
+  "years": 15,
+  "dispatch_grid_kw": 50,
+  "blocks": [
+    {
+      "id": "winter",
+      "hours": 2000,
+      "demand_kw": 1000
+    },
+    {
+      "id": "shoulder",
+      "hours": 1500,
+      "demand_kw": 500
+    },
+    {
+      "id": "summer",
+      "hours": 5260,
+      "demand_kw": 0
+    }
+  ],
+  "electricity_cny_mwh": 600,
+  "baseline_heat_cny_mwh": 250,
+  "operator_om_cny_mwh_delivered": 10,
+  "aux_mwhe_per_mwh_delivered": 0.005,
+  "backup_capacity_kw": 1000,
+  "sources": [
+    {
+      "id": "A",
+      "source_capacity_kw": 600,
+      "cop": 3,
+      "delivery_fraction": 0.9,
+      "hp_capacity_kw_output": 900,
+      "pipe_capacity_kw_output": 900,
+      "cooling_saved_mwhe_per_mwh_source": 0.06,
+      "source_om_cny_mwh_source": 3,
+      "source_capex_cny": 500000,
+      "operator_access_capex_cny": 200000
+    },
+    {
+      "id": "B",
+      "source_capacity_kw": 600,
+      "cop": 5,
+      "delivery_fraction": 0.9,
+      "hp_capacity_kw_output": 750,
+      "pipe_capacity_kw_output": 750,
+      "cooling_saved_mwhe_per_mwh_source": 0.03,
+      "source_om_cny_mwh_source": 3,
+      "source_capex_cny": 800000,
+      "operator_access_capex_cny": 200000
+    }
+  ],
+  "cases": [
+    {
+      "id": "restricted_contract",
+      "operator_shared_capex_cny": 200000,
+      "contract_cap_cny_mwh_delivered": 10,
+      "budget_cny": 300000
+    },
+    {
+      "id": "flexible_contract",
+      "operator_shared_capex_cny": 200000,
+      "contract_cap_cny_mwh_delivered": 60,
+      "budget_cny": 300000
+    },
+    {
+      "id": "operator_cost_stress",
+      "operator_shared_capex_cny": 3000000,
+      "contract_cap_cny_mwh_delivered": 60,
+      "budget_cny": 1500000
+    }
+  ],
+  "policy_routes": [
+    "none",
+    "source",
+    "operator",
+    "split"
+  ],
+  "notes": [
+    "All physical, price, cost, contract and support inputs are constructed, not measured, calibrated or legal entitlements.",
+    "Source IDs A and B are virtual; they are not two actual Chinese data centres.",
+    "The same IT service, demand and backup boundary are used in every route within a case.",
+    "Contract payments are directed from one heat-network operator to each active source; no reverse payments are admitted.",
+    "Each active project pays its source and operator access capex once; shared operator capex is paid once for a nonempty portfolio.",
+    "Support is paid at time zero on coordinated uptake; actual support is zero for the null project.",
+    "No real network GIS, peak-flow dynamics, carbon factors, taxation or public-welfare objective is inferred.",
+    "Three cases are separate stress tests; policy routes are compared at the same budget only within the same case."
+  ]
+}

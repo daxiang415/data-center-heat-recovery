@@ -1,0 +1,4 @@
+method,settings,identical_portfolios,max_abs_diff_resource_deficit_cny,max_abs_diff_direction_premium_cny,max_abs_diff_cap_premium_under_configured_contract_cny,max_abs_diff_minimum_free_grant_under_configured_contract_cny,max_abs_diff_annual_delivered_mwh,max_abs_diff_annual_source_origin_delivered_mwh,max_abs_diff_maximum_coalition_private_npv_cny
+grid100,288,288,0.0,0.0,0.0,0.0,0.0,0.0,4.656612873077393e-10
+grid50,288,288,0.0,0.0,0.0,0.0,0.0,0.0,4.656612873077393e-10
+grid25,288,288,0.0,0.0,0.0,0.0,0.0,0.0,4.656612873077393e-10

@@ -1,0 +1,6 @@
+set,settings,reversal_settings,flexible_supported_rows_zero_increment,accepted_rows_negative_resource_npv,restricted_capped_rows_less_total_more_dc_origin_vs_no_support
+S1 discount x horizon,12,4,72/72,31,4
+S2 one-at-a-time,21,12,120/126,71,5
+S3 price grid,25,6,144/150,67,3
+S4 COP grid,16,8,96/96,42,5
+S6 return margins,9,3,54/54,16,0

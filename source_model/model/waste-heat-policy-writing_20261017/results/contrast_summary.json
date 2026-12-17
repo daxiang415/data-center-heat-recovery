@@ -1,0 +1,3314 @@
+{
+  "status": "FINITE_CANDIDATE_CONTRAST_AND_ANALYTICAL_THRESHOLDS_VERIFIED",
+  "evidence_type": "constructed_analysis_not_actual_policy_effects",
+  "annuity_factor": 10.379658038180592,
+  "objective": "maximum coalition private NPV in the unchanged declared finite candidate set",
+  "physical_candidates_per_case": 15708,
+  "physical_case_enumerations": 3,
+  "contract_regimes": [
+    "directed_capped",
+    "unrestricted_two_way"
+  ],
+  "cases": [
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "none",
+      "candidate_id": 0,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        0.0
+      ],
+      "active": [],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_annual_cash_cny": 0.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": 0.0,
+      "resource_cash_npv_cny": 0.0,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": 0.0,
+      "active_sources": [],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 0.0,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 300000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 0.0,
+      "annual_backup_mwh": 2750.0,
+      "annual_source_heat_mwh": 0.0,
+      "annual_hp_output_mwh": 0.0,
+      "annual_source_origin_delivered_mwh": 0.0,
+      "annual_electric_origin_delivered_mwh": 0.0,
+      "annual_hp_electricity_mwh": 0.0,
+      "annual_aux_electricity_mwh": 0.0,
+      "annual_cooling_saved_mwh": 0.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        null
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 0.0
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "source",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        300000.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        209369.57493094343
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        209369.57493094343
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        9.605306573629617
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "operator",
+      "candidate_id": 15443,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          810.0,
+          0.0
+        ],
+        [
+          500,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        2370.0,
+        0.0
+      ],
+      "active": [
+        0
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 2370.0,
+          "source_mwh": 1755.5555555555554,
+          "hp_electricity_mwh": 877.7777777777777,
+          "hp_output_mwh": 2633.333333333333,
+          "source_origin_delivered_mwh": 1580.0,
+          "electric_origin_delivered_mwh": 790.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        57933.33333333333,
+        0.0
+      ],
+      "operator_annual_cash_cny": 35023.33333333337,
+      "source_pretransfer_npv_cny": [
+        101328.18901192897,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": -36469.77664278797,
+      "resource_cash_npv_cny": 64858.412369141006,
+      "a_i_pretransfer_npv_cny": [
+        101328.18901192897,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": -36469.77664278797,
+      "active_sources": [
+        "A"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 300000,
+      "payments_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "configured_payment_upper_pv_cny": [
+        245997.89550488003,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": [
+        245997.89550488003,
+        0.0
+      ],
+      "source_npv_cny": [
+        101328.18901192897,
+        0.0
+      ],
+      "operator_npv_cny": 263530.22335721203,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2370.0,
+      "annual_backup_mwh": 380.0,
+      "annual_source_heat_mwh": 1755.5555555555554,
+      "annual_hp_output_mwh": 2633.333333333333,
+      "annual_source_origin_delivered_mwh": 1580.0,
+      "annual_electric_origin_delivered_mwh": 790.0,
+      "annual_hp_electricity_mwh": 877.7777777777777,
+      "annual_aux_electricity_mwh": 11.85,
+      "annual_cooling_saved_mwh": 105.33333333333333,
+      "selected_contract_cny_mwh_delivered": [
+        0.0,
+        null
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 364858.412369141
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "split",
+      "candidate_id": 15443,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          810.0,
+          0.0
+        ],
+        [
+          500,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        2370.0,
+        0.0
+      ],
+      "active": [
+        0
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 2370.0,
+          "source_mwh": 1755.5555555555554,
+          "hp_electricity_mwh": 877.7777777777777,
+          "hp_output_mwh": 2633.333333333333,
+          "source_origin_delivered_mwh": 1580.0,
+          "electric_origin_delivered_mwh": 790.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        57933.33333333333,
+        0.0
+      ],
+      "operator_annual_cash_cny": 35023.33333333337,
+      "source_pretransfer_npv_cny": [
+        101328.18901192897,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": -36469.77664278797,
+      "resource_cash_npv_cny": 64858.412369141006,
+      "a_i_pretransfer_npv_cny": [
+        101328.18901192897,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": -36469.77664278797,
+      "active_sources": [
+        "A"
+      ],
+      "source_grants_cny": [
+        150000.0,
+        0.0
+      ],
+      "operator_grant_cny": 150000.0,
+      "payments_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "configured_payment_upper_pv_cny": [
+        245997.89550488003,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": [
+        245997.89550488003,
+        0.0
+      ],
+      "source_npv_cny": [
+        251328.18901192897,
+        0.0
+      ],
+      "operator_npv_cny": 113530.22335721203,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2370.0,
+      "annual_backup_mwh": 380.0,
+      "annual_source_heat_mwh": 1755.5555555555554,
+      "annual_hp_output_mwh": 2633.333333333333,
+      "annual_source_origin_delivered_mwh": 1580.0,
+      "annual_electric_origin_delivered_mwh": 790.0,
+      "annual_hp_electricity_mwh": 877.7777777777777,
+      "annual_aux_electricity_mwh": 11.85,
+      "annual_cooling_saved_mwh": 105.33333333333333,
+      "selected_contract_cny_mwh_delivered": [
+        0.0,
+        null
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 364858.412369141
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "none",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        -0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1350281.9799809712,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 300000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 1350281.9799809712
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "source",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        300000.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        -0.0,
+        209369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        9.605306573629617
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "operator",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 300000,
+      "payments_pv_cny": [
+        -0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "split",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        150000.0
+      ],
+      "operator_grant_cny": 150000.0,
+      "payments_pv_cny": [
+        -0.0,
+        359369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        217972.81880179243
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        16.486898545718503
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "none",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        509369.57493094343
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1350281.9799809712,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 300000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 1350281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "source",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        300000.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        209369.57493094343
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        209369.57493094343
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        9.605306573629617
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "operator",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 300000,
+      "payments_pv_cny": [
+        0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        509369.57493094343
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "split",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        150000.0
+      ],
+      "operator_grant_cny": 150000.0,
+      "payments_pv_cny": [
+        0.0,
+        359369.57493094343
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        359369.57493094343
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        16.486898545718503
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "none",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        -0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1350281.9799809712,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 300000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 1350281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "source",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        300000.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        -0.0,
+        209369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        9.605306573629617
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "operator",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 300000,
+      "payments_pv_cny": [
+        -0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "split",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": 1859651.5549119147,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        150000.0
+      ],
+      "operator_grant_cny": 150000.0,
+      "payments_pv_cny": [
+        -0.0,
+        359369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 1650281.9799809712,
+      "actual_support_cny": 300000.0,
+      "budget_limit_cny": 300000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        16.486898545718503
+      ],
+      "government_npv_cny": -300000.0,
+      "coalition_private_npv_cny": 1650281.9799809712
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "none",
+      "candidate_id": 0,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        0.0
+      ],
+      "active": [],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_annual_cash_cny": 0.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": 0.0,
+      "resource_cash_npv_cny": 0.0,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": 0.0,
+      "active_sources": [],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 0.0,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 1500000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 0.0,
+      "annual_backup_mwh": 2750.0,
+      "annual_source_heat_mwh": 0.0,
+      "annual_hp_output_mwh": 0.0,
+      "annual_source_origin_delivered_mwh": 0.0,
+      "annual_electric_origin_delivered_mwh": 0.0,
+      "annual_hp_electricity_mwh": 0.0,
+      "annual_aux_electricity_mwh": 0.0,
+      "annual_cooling_saved_mwh": 0.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        null
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 0.0
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "source",
+      "candidate_id": 0,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        0.0
+      ],
+      "active": [],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_annual_cash_cny": 0.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": 0.0,
+      "resource_cash_npv_cny": 0.0,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": 0.0,
+      "active_sources": [],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 0.0,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 1500000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 0.0,
+      "annual_backup_mwh": 2750.0,
+      "annual_source_heat_mwh": 0.0,
+      "annual_hp_output_mwh": 0.0,
+      "annual_source_origin_delivered_mwh": 0.0,
+      "annual_electric_origin_delivered_mwh": 0.0,
+      "annual_hp_electricity_mwh": 0.0,
+      "annual_aux_electricity_mwh": 0.0,
+      "annual_cooling_saved_mwh": 0.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        null
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 0.0
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "operator",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": -940348.4450880853,
+      "resource_cash_npv_cny": -1449718.0200190288,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": -940348.4450880853,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 1500000,
+      "payments_pv_cny": [
+        0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        509369.57493094343
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 50281.979980971315,
+      "actual_support_cny": 1500000.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -1500000.0,
+      "coalition_private_npv_cny": 50281.979980971315
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "split",
+      "candidate_id": 0,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        0.0
+      ],
+      "active": [],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_annual_cash_cny": 0.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": 0.0,
+      "resource_cash_npv_cny": 0.0,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": 0.0,
+      "active_sources": [],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "minimum_payment_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 0.0,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 1500000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 0.0,
+      "annual_backup_mwh": 2750.0,
+      "annual_source_heat_mwh": 0.0,
+      "annual_hp_output_mwh": 0.0,
+      "annual_source_origin_delivered_mwh": 0.0,
+      "annual_electric_origin_delivered_mwh": 0.0,
+      "annual_hp_electricity_mwh": 0.0,
+      "annual_aux_electricity_mwh": 0.0,
+      "annual_cooling_saved_mwh": 0.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        null
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 0.0
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "none",
+      "candidate_id": 0,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        0.0
+      ],
+      "active": [],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_annual_cash_cny": 0.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": 0.0,
+      "resource_cash_npv_cny": 0.0,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "b_operator_pretransfer_npv_cny": 0.0,
+      "active_sources": [],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        -0.0,
+        -0.0
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        0.0
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 0.0,
+      "actual_support_cny": 0.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 1500000.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 0.0,
+      "annual_backup_mwh": 2750.0,
+      "annual_source_heat_mwh": 0.0,
+      "annual_hp_output_mwh": 0.0,
+      "annual_source_origin_delivered_mwh": 0.0,
+      "annual_electric_origin_delivered_mwh": 0.0,
+      "annual_hp_electricity_mwh": 0.0,
+      "annual_aux_electricity_mwh": 0.0,
+      "annual_cooling_saved_mwh": 0.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        null
+      ],
+      "government_npv_cny": -0.0,
+      "coalition_private_npv_cny": 0.0
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "source",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": -940348.4450880853,
+      "resource_cash_npv_cny": -1449718.0200190288,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": -940348.4450880853,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        1500000.0
+      ],
+      "operator_grant_cny": 0.0,
+      "payments_pv_cny": [
+        -0.0,
+        -990630.4250690566
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 50281.979980971315,
+      "actual_support_cny": 1500000.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        -45.44742920308147
+      ],
+      "government_npv_cny": -1500000.0,
+      "coalition_private_npv_cny": 50281.979980971315
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "operator",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": -940348.4450880853,
+      "resource_cash_npv_cny": -1449718.0200190288,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": -940348.4450880853,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_grant_cny": 1500000,
+      "payments_pv_cny": [
+        -0.0,
+        509369.57493094343
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 50281.979980971315,
+      "actual_support_cny": 1500000.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        23.368490517807388
+      ],
+      "government_npv_cny": -1500000.0,
+      "coalition_private_npv_cny": 50281.979980971315
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "split",
+      "candidate_id": 1000,
+      "evidence_type": "scenario",
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": -940348.4450880853,
+      "resource_cash_npv_cny": -1449718.0200190288,
+      "a_i_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "b_operator_pretransfer_npv_cny": -940348.4450880853,
+      "active_sources": [
+        "B"
+      ],
+      "source_grants_cny": [
+        0.0,
+        750000.0
+      ],
+      "operator_grant_cny": 750000.0,
+      "payments_pv_cny": [
+        -0.0,
+        -240630.42506905657
+      ],
+      "minimum_payment_pv_cny": null,
+      "configured_payment_upper_pv_cny": [
+        0.0,
+        1307836.9128107545
+      ],
+      "enforced_payment_upper_pv_cny": null,
+      "source_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_npv_cny": 50281.979980971315,
+      "actual_support_cny": 1500000.0,
+      "budget_limit_cny": 1500000,
+      "unused_budget_cny": 0.0,
+      "annual_demand_mwh": 2750.0,
+      "annual_delivered_mwh": 2100.0,
+      "annual_backup_mwh": 650.0,
+      "annual_source_heat_mwh": 1866.6666666666667,
+      "annual_hp_output_mwh": 2333.3333333333335,
+      "annual_source_origin_delivered_mwh": 1680.0,
+      "annual_electric_origin_delivered_mwh": 420.0,
+      "annual_hp_electricity_mwh": 466.6666666666667,
+      "annual_aux_electricity_mwh": 10.5,
+      "annual_cooling_saved_mwh": 56.0,
+      "selected_contract_cny_mwh_delivered": [
+        null,
+        -11.03946934263704
+      ],
+      "government_npv_cny": -1500000.0,
+      "coalition_private_npv_cny": 50281.979980971315
+    }
+  ],
+  "candidate_counts": [
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "none",
+      "candidates": 15708,
+      "participation_feasible": 1,
+      "feasible_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "max_raw_coalition_private_npv_cny": 0.0,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "minimum_heat_among_optimal_candidates_mwh": 0.0,
+      "maximum_heat_among_optimal_candidates_mwh": 0.0,
+      "selected_candidate_id": 0,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "source",
+      "candidates": 15708,
+      "participation_feasible": 2,
+      "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "operator",
+      "candidates": 15708,
+      "participation_feasible": 74,
+      "feasible_candidate_ids_sha256": "ccffd7e3cefb8603bf56b7b79f87518ee99b0b88193c7c5ad050089aded0d702",
+      "max_raw_coalition_private_npv_cny": 364858.412369141,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "973cf5b9ab5ec19d38255834078791fabe43e5372ac889520e24532b1d1dd9c1",
+      "minimum_heat_among_optimal_candidates_mwh": 2370.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2370.0,
+      "selected_candidate_id": 15443,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "directed_capped",
+      "route": "split",
+      "candidates": 15708,
+      "participation_feasible": 54,
+      "feasible_candidate_ids_sha256": "06e31ba982c34f6f3ad73c9bf37e5d66f95708c97f19d396ef8e64c1bd0a63fe",
+      "max_raw_coalition_private_npv_cny": 364858.412369141,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "973cf5b9ab5ec19d38255834078791fabe43e5372ac889520e24532b1d1dd9c1",
+      "minimum_heat_among_optimal_candidates_mwh": 2370.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2370.0,
+      "selected_candidate_id": 15443,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "none",
+      "candidates": 15708,
+      "participation_feasible": 2733,
+      "feasible_candidate_ids_sha256": "e2132f1e84cf42072337c86985284a7812ef9637bb4e69518e8001820e41671c",
+      "max_raw_coalition_private_npv_cny": 1350281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "source",
+      "candidates": 15708,
+      "participation_feasible": 5481,
+      "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "operator",
+      "candidates": 15708,
+      "participation_feasible": 5481,
+      "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "restricted_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "split",
+      "candidates": 15708,
+      "participation_feasible": 5481,
+      "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "none",
+      "candidates": 15708,
+      "participation_feasible": 2026,
+      "feasible_candidate_ids_sha256": "bd20d4d4782ad94ece87dc146292dd03bc076b6d40069b05ff1a289281445871",
+      "max_raw_coalition_private_npv_cny": 1350281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "source",
+      "candidates": 15708,
+      "participation_feasible": 4471,
+      "feasible_candidate_ids_sha256": "bc37d52e2c40fda8625582f1d3c5d83624fbc7356e9bf616c74347f2298c2dd4",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "operator",
+      "candidates": 15708,
+      "participation_feasible": 3146,
+      "feasible_candidate_ids_sha256": "0a163d4776de9be155e51906b0c6dad9a95d359b4f3e66d3e2b963729ede00ac",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "directed_capped",
+      "route": "split",
+      "candidates": 15708,
+      "participation_feasible": 3878,
+      "feasible_candidate_ids_sha256": "cee0175113aa846b72b0d5d9ab19523449a426b9cc7448406af7d559db14bbcc",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "none",
+      "candidates": 15708,
+      "participation_feasible": 2733,
+      "feasible_candidate_ids_sha256": "e2132f1e84cf42072337c86985284a7812ef9637bb4e69518e8001820e41671c",
+      "max_raw_coalition_private_npv_cny": 1350281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "source",
+      "candidates": 15708,
+      "participation_feasible": 5481,
+      "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "operator",
+      "candidates": 15708,
+      "participation_feasible": 5481,
+      "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "flexible_contract",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "split",
+      "candidates": 15708,
+      "participation_feasible": 5481,
+      "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+      "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "none",
+      "candidates": 15708,
+      "participation_feasible": 1,
+      "feasible_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "max_raw_coalition_private_npv_cny": 0.0,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "minimum_heat_among_optimal_candidates_mwh": 0.0,
+      "maximum_heat_among_optimal_candidates_mwh": 0.0,
+      "selected_candidate_id": 0,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "source",
+      "candidates": 15708,
+      "participation_feasible": 1,
+      "feasible_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "max_raw_coalition_private_npv_cny": 0.0,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "minimum_heat_among_optimal_candidates_mwh": 0.0,
+      "maximum_heat_among_optimal_candidates_mwh": 0.0,
+      "selected_candidate_id": 0,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "operator",
+      "candidates": 15708,
+      "participation_feasible": 2,
+      "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+      "max_raw_coalition_private_npv_cny": 50281.979980971315,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "directed_capped",
+      "route": "split",
+      "candidates": 15708,
+      "participation_feasible": 1,
+      "feasible_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "max_raw_coalition_private_npv_cny": 0.0,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "minimum_heat_among_optimal_candidates_mwh": 0.0,
+      "maximum_heat_among_optimal_candidates_mwh": 0.0,
+      "selected_candidate_id": 0,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "none",
+      "candidates": 15708,
+      "participation_feasible": 1,
+      "feasible_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "max_raw_coalition_private_npv_cny": 0.0,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "minimum_heat_among_optimal_candidates_mwh": 0.0,
+      "maximum_heat_among_optimal_candidates_mwh": 0.0,
+      "selected_candidate_id": 0,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "source",
+      "candidates": 15708,
+      "participation_feasible": 2,
+      "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+      "max_raw_coalition_private_npv_cny": 50281.979980971315,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "operator",
+      "candidates": 15708,
+      "participation_feasible": 2,
+      "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+      "max_raw_coalition_private_npv_cny": 50281.979980971315,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "transfer_regime": "unrestricted_two_way",
+      "route": "split",
+      "candidates": 15708,
+      "participation_feasible": 2,
+      "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+      "max_raw_coalition_private_npv_cny": 50281.979980971315,
+      "optimal_objective_tolerance_cny": 1e-06,
+      "optimal_candidate_count": 1,
+      "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+      "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+      "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+      "selected_candidate_id": 1000,
+      "selected_is_in_raw_optimal_tolerance_set": true
+    }
+  ],
+  "id_and_tie_definitions": {
+    "candidate_ids": "zero-based original vendor.candidates enumeration order, separately reset for each case",
+    "id_set_hash": "SHA256 of UTF-8 newline-joined ascending decimal IDs, no trailing newline",
+    "optimal_set": "all feasible candidates with abs(raw coalition private NPV - raw maximum) <= 1e-6 CNY; independent of row_score",
+    "selected_row": "original vendor.row_score: six-decimal rounded private NPV, then lower support, larger heat, fewer active sources; first encountered exact-score tie retained"
+  },
+  "archive_reproduction": {
+    "status": "PASS",
+    "selected_rows_compared": 12,
+    "numeric_values_compared": 584,
+    "maximum_numeric_error_cny_or_physical_units": 0.0,
+    "absolute_comparison_tolerance": 1e-06,
+    "all_original_directed_feasibility_counts_match": true
+  },
+  "archive_resource_benchmark_max_error": 0.0,
+  "resource_benchmarks_including_null": {
+    "restricted_contract": {
+      "candidate_id": 1000,
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712
+    },
+    "flexible_contract": {
+      "candidate_id": 1000,
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712
+    },
+    "operator_cost_stress": {
+      "candidate_id": 0,
+      "dispatch_kw": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        0.0
+      ],
+      "active": [],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_annual_cash_cny": 0.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        0.0
+      ],
+      "operator_pretransfer_npv_cny": 0.0,
+      "resource_cash_npv_cny": 0.0
+    }
+  },
+  "best_nonempty_resource_candidates": {
+    "restricted_contract": {
+      "candidate_id": 1000,
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712
+    },
+    "flexible_contract": {
+      "candidate_id": 1000,
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": 1859651.5549119147,
+      "resource_cash_npv_cny": 1350281.9799809712
+    },
+    "operator_cost_stress": {
+      "candidate_id": 1000,
+      "dispatch_kw": [
+        [
+          0.0,
+          675.0
+        ],
+        [
+          0.0,
+          500
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "annual_delivered_by_source_mwh": [
+        0.0,
+        2100.0
+      ],
+      "active": [
+        1
+      ],
+      "energy": [
+        {
+          "delivered_mwh": 0.0,
+          "source_mwh": 0.0,
+          "hp_electricity_mwh": 0.0,
+          "hp_output_mwh": 0.0,
+          "source_origin_delivered_mwh": 0.0,
+          "electric_origin_delivered_mwh": 0.0
+        },
+        {
+          "delivered_mwh": 2100.0,
+          "source_mwh": 1866.6666666666667,
+          "hp_electricity_mwh": 466.6666666666667,
+          "hp_output_mwh": 2333.3333333333335,
+          "source_origin_delivered_mwh": 1680.0,
+          "electric_origin_delivered_mwh": 420.0
+        }
+      ],
+      "source_annual_cash_cny": [
+        0.0,
+        28000.0
+      ],
+      "operator_annual_cash_cny": 217700.0,
+      "source_pretransfer_npv_cny": [
+        0.0,
+        -509369.57493094343
+      ],
+      "operator_pretransfer_npv_cny": -940348.4450880853,
+      "resource_cash_npv_cny": -1449718.0200190288
+    }
+  },
+  "neutrality_all_passed": true,
+  "ledger_maximum_residuals": {
+    "source_actor_identity": 0.0,
+    "operator_actor_identity": 1.1641532182693481e-10,
+    "private_resource_support_identity": 1.1641532182693481e-10,
+    "private_government_resource_identity": 1.1641532182693481e-10,
+    "heat_service_identity": 0.0,
+    "heat_origin_identity": 4.547473508864641e-13,
+    "delivered_origin_identity": 4.547473508864641e-13,
+    "complete_or_null_budget_identity": 0.0
+  },
+  "flexible_contract_zero_additional_heat_preserved": true,
+  "operator_stress_negative_resource_npv_preserved": true,
+  "grant_threshold_outputs": {
+    "anchor_count": 4,
+    "threshold_rows": 12,
+    "frontier_rows": 408,
+    "maximum_formula_error_cny": 0.0
+  },
+  "input_sha256": "556d170b748e12609b7422694588eb5efed187547ae1a61d6f816ae47de942e6",
+  "frozen_vendor_sha256": "b5c1c767793dd88fe7cc012050bbbb11d700d241dac1c46c37588b4c5bff30d1",
+  "participation_module_sha256": "5ffd8b9bd10379b2886c0a0f3013d8540998cfb1118ea155916f1879c7c6f9c1",
+  "limitations": [
+    "All physical and financial inputs are constructed",
+    "Unrestricted transfers are a negative control, not observed contracts or a legal interpretation",
+    "Candidate maxima are finite-set results, not continuous or spatial optimality certificates",
+    "Support is paid in full at t0 only for nonempty uptake; none and null receive zero",
+    "No recipient ranking is claimed independent of payment/eligibility constraints",
+    "Resource cash NPV excludes internal payments and government grants, and is not full social welfare",
+    "Four grant frontiers vary financial allocation for fixed archived dispatches, not physical source capacity"
+  ]
+}

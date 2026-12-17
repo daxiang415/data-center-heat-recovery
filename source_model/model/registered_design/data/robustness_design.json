@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "registered_before_analysis_run": true,
+  "date": "2026-10-18",
+  "evidence_type": "constructed_full_factorial_robustness_not_field_calibration",
+  "source_root": "waste-heat-policy-writing_20261017",
+  "output_root": "registered_design",
+  "factors": {
+    "capex_multiplier": [
+      0.75,
+      1,
+      1.25
+    ],
+    "cooling_saved_coefficient_multiplier": [
+      0,
+      0.5,
+      1,
+      1.5
+    ],
+    "method": [
+      "grid100",
+      "grid50",
+      "grid25",
+      "continuous_lp"
+    ],
+    "case_id": [
+      "restricted_contract",
+      "flexible_contract",
+      "operator_cost_stress"
+    ],
+    "route": [
+      "none",
+      "source",
+      "operator",
+      "split"
+    ],
+    "transfer_regime": [
+      "directed_capped",
+      "unrestricted_two_way"
+    ]
+  },
+  "expected_outcome_rows": 1152,
+  "finite_candidates": [
+    {
+      "grid_kw": 100,
+      "block_options": [
+        78,
+        21,
+        1
+      ],
+      "candidates": 1638
+    },
+    {
+      "grid_kw": 50,
+      "block_options": [
+        238,
+        66,
+        1
+      ],
+      "candidates": 15708
+    },
+    {
+      "grid_kw": 25,
+      "block_options": [
+        776,
+        231,
+        1
+      ],
+      "candidates": 179256
+    }
+  ],
+  "changed_inputs": {
+    "capex_multiplier": [
+      "source_capex_cny",
+      "operator_access_capex_cny",
+      "operator_shared_capex_cny"
+    ],
+    "cooling_multiplier": [
+      "cooling_saved_mwhe_per_mwh_source"
+    ]
+  },
+  "unchanged_inputs": [
+    "source/HP/pipe capacities",
+    "COP and delivery fractions",
+    "three-block same IT and heat service",
+    "energy prices and source/operator O&M",
+    "case budget and payment-rate cap",
+    "fixed full award to every nonempty selected candidate; null award zero"
+  ],
+  "objective": "Maximum coordinated coalition private NPV, R+G for a nonempty build/positive-flow portfolio; no build 0",
+  "finite_selection": {
+    "candidate_generator": "unaltered frozen vendor.candidates, only dispatch_grid_kw replaced",
+    "cash_tolerance_cny": 1e-07,
+    "raw_optimal_tolerance_cny": 1e-06,
+    "representative": "original vendor.row_score: Python round(private,6), then lower outlay, higher heat, fewer active sources; first exact-score tie",
+    "null": "no active source when delivered heat is <=1e-9; all capex/grants/payments zero",
+    "baseline_hard_check": "capex=1,cooling=1,grid50:24 selected dispatches/ledgers and all feasible/raw-optimal set hashes must match v1"
+  },
+  "continuous_reference": {
+    "algorithm": "scipy.optimize.linprog(method=highs), separately for fixed built subsets A, B, A+B; explicit source and network participation plus payment variables; null compared separately",
+    "flows": "block/source delivered kW, each bounded by delivery cap and same block demand",
+    "cash": "same affine annual cash and once-only costs as frozen vendor",
+    "payments": "one-way 0<=P_i<=cap_rate*AF*annual_delivery_i; unrestricted signed P_i; inactive P_i=0",
+    "grant_weights": "source and split grant shares divided by source count in fixed built subset, not all possible sources",
+    "weak_participation": "zero cash NPVs are allowed; budget and raw objective ties with null reported explicitly",
+    "zero_flow_boundary": "Closed LP bounds are a relaxation of positive-flow active subsets. Audit each optimum for zero annual source flow; seek positive-flow optimum/feasible witness on optimal face before claiming attained optimum. Unattained or purely zero-flow boundary results explicitly flagged, never silently called operating projects.",
+    "tie_scope": "Continuous raw optimal faces/heat ranges and numerical representative conventions reported separately; no claim of a finite enumerated continuous optset",
+    "solver_cash_tolerance_cny": 1e-06,
+    "reference_only": "continuous LP does not replace or relabel archived finite grid optimum"
+  },
+  "planned_files": [
+    "analysis/robustness.py",
+    "results/robustness_outcomes.csv",
+    "results/robustness_grid_comparison.csv",
+    "results/robustness_baseline_checks.json",
+    "results/robustness_lp_audit.json",
+    "results/robustness_summary.json",
+    "reports/robustness_findings.md"
+  ],
+  "falsifiable_questions": [
+    "Does selected uptake/recipient ranking change when once-only investment or cooling credit changes?",
+    "Do fixed-budget grid objectives/heat converge to continuous positive-flow portfolio optimum?",
+    "Where does flexible zero-additionality survive or fail across financial assumptions?",
+    "How often do total-delivered and source-origin heat rank differently, and are resource-negative accepted outcomes retained?"
+  ],
+  "reporting": "All1152 combinations including null/zero/negative increments and adverse cases; numerical verification is not empirical sample size",
+  "no_install_download_or_old_file_modification": true
+}

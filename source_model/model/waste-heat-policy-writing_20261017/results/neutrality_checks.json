@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "all_three_recipient_routes_neutral_under_unrestricted_transfers": true,
+  "same_present_value_budget_and_no_tax_eligibility_or_liquidity_constraints_assumed": true,
+  "id_and_tie_definitions": {
+    "candidate_ids": "zero-based original vendor.candidates enumeration order, separately reset for each case",
+    "id_set_hash": "SHA256 of UTF-8 newline-joined ascending decimal IDs, no trailing newline",
+    "optimal_set": "all feasible candidates with abs(raw coalition private NPV - raw maximum) <= 1e-6 CNY; independent of row_score",
+    "selected_row": "original vendor.row_score: six-decimal rounded private NPV, then lower support, larger heat, fewer active sources; first encountered exact-score tie retained"
+  },
+  "checks": [
+    {
+      "case_id": "restricted_contract",
+      "routes_compared": [
+        "source",
+        "operator",
+        "split"
+      ],
+      "same_feasible_candidate_set": true,
+      "same_optimal_candidate_set_within_objective_tolerance": true,
+      "maximum_optimal_value_spread_cny": 0.0,
+      "records": [
+        {
+          "case_id": "restricted_contract",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "source",
+          "candidates": 15708,
+          "participation_feasible": 5481,
+          "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+          "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        },
+        {
+          "case_id": "restricted_contract",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "operator",
+          "candidates": 15708,
+          "participation_feasible": 5481,
+          "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+          "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        },
+        {
+          "case_id": "restricted_contract",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "split",
+          "candidates": 15708,
+          "participation_feasible": 5481,
+          "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+          "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        }
+      ]
+    },
+    {
+      "case_id": "flexible_contract",
+      "routes_compared": [
+        "source",
+        "operator",
+        "split"
+      ],
+      "same_feasible_candidate_set": true,
+      "same_optimal_candidate_set_within_objective_tolerance": true,
+      "maximum_optimal_value_spread_cny": 0.0,
+      "records": [
+        {
+          "case_id": "flexible_contract",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "source",
+          "candidates": 15708,
+          "participation_feasible": 5481,
+          "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+          "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        },
+        {
+          "case_id": "flexible_contract",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "operator",
+          "candidates": 15708,
+          "participation_feasible": 5481,
+          "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+          "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        },
+        {
+          "case_id": "flexible_contract",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "split",
+          "candidates": 15708,
+          "participation_feasible": 5481,
+          "feasible_candidate_ids_sha256": "c254eecfb3e6dd26d0331c1a04b103079cc8cb435c3e8e66807d47bfe000fe03",
+          "max_raw_coalition_private_npv_cny": 1650281.9799809712,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        }
+      ]
+    },
+    {
+      "case_id": "operator_cost_stress",
+      "routes_compared": [
+        "source",
+        "operator",
+        "split"
+      ],
+      "same_feasible_candidate_set": true,
+      "same_optimal_candidate_set_within_objective_tolerance": true,
+      "maximum_optimal_value_spread_cny": 0.0,
+      "records": [
+        {
+          "case_id": "operator_cost_stress",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "source",
+          "candidates": 15708,
+          "participation_feasible": 2,
+          "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+          "max_raw_coalition_private_npv_cny": 50281.979980971315,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        },
+        {
+          "case_id": "operator_cost_stress",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "operator",
+          "candidates": 15708,
+          "participation_feasible": 2,
+          "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+          "max_raw_coalition_private_npv_cny": 50281.979980971315,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        },
+        {
+          "case_id": "operator_cost_stress",
+          "transfer_regime": "unrestricted_two_way",
+          "route": "split",
+          "candidates": 15708,
+          "participation_feasible": 2,
+          "feasible_candidate_ids_sha256": "c720e37ca69afaee90e1d972dc1fd1e6eba5abbf0e9d15df2a1e4b5bdfd824ca",
+          "max_raw_coalition_private_npv_cny": 50281.979980971315,
+          "optimal_objective_tolerance_cny": 1e-06,
+          "optimal_candidate_count": 1,
+          "optimal_candidate_ids_sha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58",
+          "minimum_heat_among_optimal_candidates_mwh": 2100.0,
+          "maximum_heat_among_optimal_candidates_mwh": 2100.0,
+          "selected_candidate_id": 1000,
+          "selected_is_in_raw_optimal_tolerance_set": true
+        }
+      ]
+    }
+  ],
+  "coalition_sum_feasibility_oracle_comparisons": 188496
+}

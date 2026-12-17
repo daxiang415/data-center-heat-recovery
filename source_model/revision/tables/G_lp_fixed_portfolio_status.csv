@@ -1,0 +1,7 @@
+case_id,transfer_regime,ATTAINED_POSITIVE_FLOW,INFEASIBLE_FIXED_BUILD
+flexible_contract,directed_capped,114,30
+flexible_contract,unrestricted_two_way,124,20
+operator_cost_stress,directed_capped,18,126
+operator_cost_stress,unrestricted_two_way,33,111
+restricted_contract,directed_capped,37,107
+restricted_contract,unrestricted_two_way,124,20
